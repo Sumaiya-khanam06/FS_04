@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chat App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- LOGIN -->
+<div id="authOverlay" class="auth-overlay">
+    <div class="auth-box">
+        <h2>💬 Enter Chat</h2>
+        <input id="authUser" placeholder="Enter username">
+        <button onclick="login()">Enter</button>
+    </div>
+</div>
+
+<!-- APP -->
+<div class="app" id="app">
+
+    <div class="sidebar">
+        <div class="sidebar-header">🟢 Users</div>
+        <ul id="userList"></ul>
+    </div>
+
+    <div class="chat-container">
+        <div class="chat-header">💬 Global Chat</div>
+
+        <input id="username" type="hidden">
+
+        <div id="messages"></div>
+
+        <div class="input-box">
+            <input id="messageInput" placeholder="Type message...">
+            <button onclick="sendMessage()">➤</button>
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
